@@ -93,3 +93,7 @@ date,account,order_id,code,name,side,shares,price,amount,commission,stamp_tax,tr
 2026-11-27,overnight/random_strong,20261126-overnight_random_strong-sz300049,sz300049,福瑞医科,sell,500,39.49,19745.0,5,9.87,0.2,0.0,-40.27,,True,overnight_exit,open_auction,
 2026-11-27,overnight/random_strong,20261126-overnight_random_strong-sz301211,sz301211,亨迪药业,sell,1700,11.0,18700.0,5,9.35,0.19,0.0,-1532.79,,True,overnight_exit,open_auction,
 2026-11-27,overnight/random_strong,20261126-overnight_random_strong-sh603466,sh603466,风语筑,sell,1200,15.77,18924.0,5,9.46,0.19,0.0,-391.84,,True,overnight_exit,open_auction,
+2026-11-30,overnight/random_strong,20261130-overnight_random_strong-sz000066,sz000066,中国长城,buy,1600,12.39,19824.0,5,0.0,0.2,0.0,,True,,overnight_entry,close_auction,
+2026-11-30,overnight/random_strong,20261130-overnight_random_strong-sz301218,sz301218,华是科技,buy,200,88.86,17772.0,5,0.0,0.18,0.0,,True,,overnight_entry,close_auction,
+2026-11-30,overnight/random_strong,20261130-overnight_random_strong-sh688020,sh688020,方邦股份,buy,200,71.0,14200.0,5,0.0,0.14,0.0,,True,,overnight_entry,close_auction,
+2026-11-30,overnight/random_strong,20261130-overnight_random_strong-sz301093,sz301093,华兰股份,buy,400,49.79,19916.0,5,0.0,0.2,0.0,,True,,overnight_entry,close_auction,
