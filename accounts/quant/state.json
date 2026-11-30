@@ -2,22 +2,9 @@
   "name": "quant",
   "strategy": "quant",
   "initial_cash": 100000,
-  "cash": 49200.10999999995,
+  "cash": 51782.85999999996,
   "start_date": "2026-10-23",
   "positions": {
-    "sh601166": {
-      "name": "兴业银行",
-      "kind": "stock",
-      "role": "stock",
-      "shares": 600.0,
-      "cost": 11783.12,
-      "first_buy_date": "2026-11-11",
-      "hfq": 5.9911993595577,
-      "last_buy_date": "2026-11-11",
-      "last_price": 20.13,
-      "stop_price": 18.067,
-      "high_close": 20.54
-    },
     "sh600887": {
       "name": "伊利股份",
       "kind": "stock",
@@ -31,43 +18,53 @@
       "stop_price": 29.807,
       "high_close": 33.58
     },
-    "sh600919": {
-      "name": "江苏银行",
-      "kind": "stock",
-      "role": "stock",
-      "shares": 900.0,
-      "cost": 12112.82,
-      "first_buy_date": "2026-11-23",
-      "hfq": 1.7060733710815,
-      "last_buy_date": "2026-11-23",
-      "last_price": 13.46,
-      "stop_price": 12.382,
-      "high_close": 13.69
-    },
-    "sz000530": {
-      "name": "冰山冷热",
-      "kind": "stock",
-      "role": "stock",
-      "shares": 100.0,
-      "cost": 1431.4099999999999,
-      "first_buy_date": "2026-11-25",
-      "hfq": 10.9831077709184,
-      "last_buy_date": "2026-11-25",
-      "last_price": 15.45,
-      "stop_price": 13.169,
-      "high_close": 16.17
-    },
     "sh510300": {
       "name": "沪深300ETF",
       "kind": "etf",
       "role": "park",
-      "shares": 3000.0,
-      "cost": 12446.0,
+      "shares": 500.0,
+      "cost": 2074.333333333334,
       "first_buy_date": "2026-11-27",
       "hfq": 1.0,
       "last_buy_date": "2026-11-27",
       "last_price": 3.959,
       "high_close": 3.959
+    },
+    "sz002148": {
+      "name": "北纬科技",
+      "kind": "stock",
+      "role": "stock",
+      "shares": 1000.0,
+      "cost": 11156.11,
+      "first_buy_date": "2026-11-30",
+      "hfq": 10.6259569980494,
+      "last_buy_date": "2026-11-30",
+      "last_price": 11.14,
+      "stop_price": 10.264
+    },
+    "sz002685": {
+      "name": "华东重机",
+      "kind": "stock",
+      "role": "stock",
+      "shares": 1400.0,
+      "cost": 11482.310000000001,
+      "first_buy_date": "2026-11-30",
+      "hfq": 2.9006695990003,
+      "last_buy_date": "2026-11-30",
+      "last_price": 8.19,
+      "stop_price": 7.546
+    },
+    "sh605577": {
+      "name": "龙版传媒",
+      "kind": "stock",
+      "role": "stock",
+      "shares": 500.0,
+      "cost": 10756.61,
+      "first_buy_date": "2026-11-30",
+      "hfq": 1.0546406938702,
+      "last_buy_date": "2026-11-30",
+      "last_price": 21.46,
+      "stop_price": 19.792
     }
   },
   "peak": 100230.33999999997,
@@ -99,6 +96,7 @@
     "2026-11-24",
     "2026-11-25",
     "2026-11-26",
-    "2026-11-27"
+    "2026-11-27",
+    "2026-11-30"
   ]
 }
