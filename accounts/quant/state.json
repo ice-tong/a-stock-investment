@@ -14,7 +14,7 @@
       "first_buy_date": "2026-11-17",
       "hfq": 109.20660346095481,
       "last_buy_date": "2026-11-17",
-      "last_price": 32.63,
+      "last_price": 32.44,
       "stop_price": 29.807,
       "high_close": 33.58
     },
@@ -27,8 +27,8 @@
       "first_buy_date": "2026-11-27",
       "hfq": 1.0,
       "last_buy_date": "2026-11-27",
-      "last_price": 3.959,
-      "high_close": 3.959
+      "last_price": 4.162,
+      "high_close": 4.162
     },
     "sz002148": {
       "name": "北纬科技",
@@ -39,8 +39,9 @@
       "first_buy_date": "2026-11-30",
       "hfq": 10.6259569980494,
       "last_buy_date": "2026-11-30",
-      "last_price": 11.14,
-      "stop_price": 10.264
+      "last_price": 11.02,
+      "stop_price": 10.264,
+      "high_close": 11.02
     },
     "sz002685": {
       "name": "华东重机",
@@ -51,8 +52,9 @@
       "first_buy_date": "2026-11-30",
       "hfq": 2.9006695990003,
       "last_buy_date": "2026-11-30",
-      "last_price": 8.19,
-      "stop_price": 7.546
+      "last_price": 8.26,
+      "stop_price": 7.546,
+      "high_close": 8.26
     },
     "sh605577": {
       "name": "龙版传媒",
@@ -63,8 +65,9 @@
       "first_buy_date": "2026-11-30",
       "hfq": 1.0546406938702,
       "last_buy_date": "2026-11-30",
-      "last_price": 21.46,
-      "stop_price": 19.792
+      "last_price": 21.24,
+      "stop_price": 19.792,
+      "high_close": 21.24
     }
   },
   "peak": 100230.33999999997,
@@ -72,7 +75,7 @@
   "breaker_until": null,
   "dd_warn": false,
   "pending_exits": {},
-  "last_settled": "2026-11-27",
+  "last_settled": "2026-11-30",
   "executed": [
     "2026-10-26",
     "2026-10-27",
