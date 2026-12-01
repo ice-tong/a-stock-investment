@@ -44,3 +44,5 @@ date,account,order_id,code,name,side,shares,price,amount,commission,stamp_tax,tr
 2026-11-30,quant,20261130-quant-04,sz002148,北纬科技,buy,1000.0,11.151,11151.0,5,0.0,0.11,11.0,,True,,entry,minute,
 2026-11-30,quant,20261130-quant-05,sz002685,华东重机,buy,1400.0,8.198,11477.2,5,0.0,0.11,11.2,,True,,entry,minute,
 2026-11-30,quant,20261130-quant-06,sh605577,龙版传媒,buy,500.0,21.503,10751.5,5,0.0,0.11,21.5,,True,,entry,minute,
+2026-12-01,quant,20261201-quant-03,sh600887,伊利股份,sell,300.0,32.857,9857.1,5,4.93,0.1,9.9,127.37,,True,exit,minute,
+2026-12-01,quant,20261201-quant-07,sh510300,沪深300ETF,buy,3000.0,4.156,12468.0,5,0.0,0.0,6.0,,False,,park,minute,

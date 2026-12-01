@@ -2,32 +2,19 @@
   "name": "quant",
   "strategy": "quant",
   "initial_cash": 100000,
-  "cash": 51782.85999999996,
+  "cash": 49156.92999999996,
   "start_date": "2026-10-23",
   "positions": {
-    "sh600887": {
-      "name": "伊利股份",
-      "kind": "stock",
-      "role": "stock",
-      "shares": 300.0,
-      "cost": 9719.699999999999,
-      "first_buy_date": "2026-11-17",
-      "hfq": 109.20660346095481,
-      "last_buy_date": "2026-11-17",
-      "last_price": 32.44,
-      "stop_price": 29.807,
-      "high_close": 33.58
-    },
     "sh510300": {
       "name": "沪深300ETF",
       "kind": "etf",
       "role": "park",
-      "shares": 500.0,
-      "cost": 2074.333333333334,
+      "shares": 3500.0,
+      "cost": 14547.333333333332,
       "first_buy_date": "2026-11-27",
       "hfq": 1.0,
-      "last_buy_date": "2026-11-27",
-      "last_price": 4.162,
+      "last_buy_date": "2026-12-01",
+      "last_price": 4.154,
       "high_close": 4.162
     },
     "sz002148": {
@@ -100,6 +87,7 @@
     "2026-11-25",
     "2026-11-26",
     "2026-11-27",
-    "2026-11-30"
+    "2026-11-30",
+    "2026-12-01"
   ]
 }
