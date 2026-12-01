@@ -91,3 +91,7 @@ date,account,order_id,code,name,side,shares,price,amount,commission,stamp_tax,tr
 2026-11-30,overnight/quant,20261130-overnight_quant-sh688386,sh688386,泛亚微透,buy,300,51.4,15420.0,5,0.0,0.15,0.0,,True,,overnight_entry,close_auction,
 2026-11-30,overnight/quant,20261130-overnight_quant-sz300976,sz300976,达瑞电子,buy,300,52.5,15750.0,5,0.0,0.16,0.0,,True,,overnight_entry,close_auction,
 2026-11-30,overnight/quant,20261130-overnight_quant-sz301002,sz301002,崧盛股份,buy,600,29.09,17454.0,5,0.0,0.17,0.0,,True,,overnight_entry,close_auction,
+2026-12-01,overnight/quant,20261130-overnight_quant-sh688781,sh688781,视涯科技,sell,300,57.86,17358.0,5,8.68,0.17,0.0,-652.03,,True,overnight_exit,open_auction,
+2026-12-01,overnight/quant,20261130-overnight_quant-sh688386,sh688386,泛亚微透,sell,300,49.1,14730.0,5,7.37,0.15,0.0,-707.67,,True,overnight_exit,open_auction,
+2026-12-01,overnight/quant,20261130-overnight_quant-sz300976,sz300976,达瑞电子,sell,300,49.81,14943.0,5,7.47,0.15,0.0,-824.78,,True,overnight_exit,open_auction,
+2026-12-01,overnight/quant,20261130-overnight_quant-sz301002,sz301002,崧盛股份,sell,600,28.81,17286.0,5,8.64,0.17,0.0,-186.98,,True,overnight_exit,open_auction,

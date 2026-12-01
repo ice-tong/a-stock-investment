@@ -97,3 +97,7 @@ date,account,order_id,code,name,side,shares,price,amount,commission,stamp_tax,tr
 2026-11-30,overnight/random_strong,20261130-overnight_random_strong-sz301218,sz301218,华是科技,buy,200,88.86,17772.0,5,0.0,0.18,0.0,,True,,overnight_entry,close_auction,
 2026-11-30,overnight/random_strong,20261130-overnight_random_strong-sh688020,sh688020,方邦股份,buy,200,71.0,14200.0,5,0.0,0.14,0.0,,True,,overnight_entry,close_auction,
 2026-11-30,overnight/random_strong,20261130-overnight_random_strong-sz301093,sz301093,华兰股份,buy,400,49.79,19916.0,5,0.0,0.2,0.0,,True,,overnight_entry,close_auction,
+2026-12-01,overnight/random_strong,20261130-overnight_random_strong-sz000066,sz000066,中国长城,sell,1600,12.3,19680.0,5,9.84,0.2,0.0,-164.24,,True,overnight_exit,open_auction,
+2026-12-01,overnight/random_strong,20261130-overnight_random_strong-sz301218,sz301218,华是科技,sell,200,87.99,17598.0,5,8.8,0.18,0.0,-193.16,,True,overnight_exit,open_auction,
+2026-12-01,overnight/random_strong,20261130-overnight_random_strong-sh688020,sh688020,方邦股份,sell,200,69.95,13990.0,5,7.0,0.14,0.0,-227.28,,True,overnight_exit,open_auction,
+2026-12-01,overnight/random_strong,20261130-overnight_random_strong-sz301093,sz301093,华兰股份,sell,400,49.29,19716.0,5,9.86,0.2,0.0,-220.26,,True,overnight_exit,open_auction,

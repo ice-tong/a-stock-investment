@@ -97,3 +97,7 @@ date,account,order_id,code,name,side,shares,price,amount,commission,stamp_tax,tr
 2026-11-30,overnight/random,20261130-overnight_random-sz002264,sz002264,新 华 都,buy,4000,5.7,22800.0,5.7,0.0,0.23,0.0,,True,,overnight_entry,close_auction,
 2026-11-30,overnight/random,20261130-overnight_random-sz002811,sz002811,郑中设计,buy,1600,13.89,22224.0,5.56,0.0,0.22,0.0,,True,,overnight_entry,close_auction,
 2026-11-30,overnight/random,20261130-overnight_random-sh601156,sh601156,东航物流,buy,1200,19.05,22860.0,5.71,0.0,0.23,0.0,,True,,overnight_entry,close_auction,
+2026-12-01,overnight/random,20261130-overnight_random-sz300037,sz300037,新宙邦,sell,400,49.8,19920.0,5,9.96,0.2,0.0,-348.42,,True,overnight_exit,open_auction,
+2026-12-01,overnight/random,20261130-overnight_random-sz002264,sz002264,新 华 都,sell,4000,5.61,22440.0,5.61,11.22,0.22,0.0,-382.98,,True,overnight_exit,open_auction,
+2026-12-01,overnight/random,20261130-overnight_random-sz002811,sz002811,郑中设计,sell,1600,13.87,22192.0,5.55,11.1,0.22,0.0,-54.65,,True,overnight_exit,open_auction,
+2026-12-01,overnight/random,20261130-overnight_random-sh601156,sh601156,东航物流,sell,1200,18.97,22764.0,5.69,11.38,0.23,0.0,-119.24,,True,overnight_exit,open_auction,

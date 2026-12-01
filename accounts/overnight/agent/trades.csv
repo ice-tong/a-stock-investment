@@ -15,3 +15,5 @@ date,account,order_id,code,name,side,shares,price,amount,commission,stamp_tax,tr
 2026-11-12,overnight/agent,20261111-overnight_agent-sh601138,sh601138,工业富联,sell,200,44.78,8956.0,5,4.48,0.09,0.0,-170.66,,True,overnight_exit,open_auction,
 2026-11-30,overnight/agent,20261130-overnight_agent-sz002463,sz002463,沪电股份,buy,100,95.9,9590.0,5,0.0,0.1,0.0,,True,,overnight_entry,close_auction,
 2026-11-30,overnight/agent,20261130-overnight_agent-sz000977,sz000977,浪潮信息,buy,100,49.76,4976.0,5,0.0,0.05,0.0,,True,,overnight_entry,close_auction,
+2026-12-01,overnight/agent,20261130-overnight_agent-sz002463,sz002463,沪电股份,sell,100,93.0,9300.0,5,4.65,0.09,0.0,-304.84,,True,overnight_exit,open_auction,
+2026-12-01,overnight/agent,20261130-overnight_agent-sz000977,sz000977,浪潮信息,sell,100,49.14,4914.0,5,2.46,0.05,0.0,-74.56,,True,overnight_exit,open_auction,
