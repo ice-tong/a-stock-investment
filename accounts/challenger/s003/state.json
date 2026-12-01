@@ -2,18 +2,9 @@
   "name": "challenger/s003",
   "strategy": "s003-r5-v1",
   "initial_cash": 100000.0,
-  "cash": 6030.05,
+  "cash": 7163.56,
   "start_date": "2026-11-02",
   "positions": {
-    "sz002054": {
-      "name": "德美化工",
-      "kind": "stock",
-      "shares": 1600.0,
-      "cost": 9934.7,
-      "first_buy_date": "2026-11-02",
-      "hfq": 3.5780452606683,
-      "last_price": 6.04
-    },
     "sh600262": {
       "name": "北方股份",
       "kind": "stock",
@@ -21,7 +12,7 @@
       "cost": 8611.49,
       "first_buy_date": "2026-11-02",
       "hfq": 2.2653671990293,
-      "last_price": 13.0
+      "last_price": 13.09
     },
     "sz301408": {
       "name": "华人健康",
@@ -30,52 +21,7 @@
       "cost": 9520.9,
       "first_buy_date": "2026-11-02",
       "hfq": 1.0236976995144,
-      "last_price": 12.57
-    },
-    "sz300453": {
-      "name": "三鑫医疗",
-      "kind": "stock",
-      "shares": 1000.0,
-      "cost": 9304.09,
-      "first_buy_date": "2026-11-02",
-      "hfq": 7.436745905399901,
-      "last_price": 9.27
-    },
-    "sz301175": {
-      "name": "中科环保",
-      "kind": "stock",
-      "shares": 1700.0,
-      "cost": 9467.289999999999,
-      "first_buy_date": "2026-11-02",
-      "hfq": 1.0991712900437,
-      "last_price": 5.42
-    },
-    "sz300407": {
-      "name": "凯发电气",
-      "kind": "stock",
-      "shares": 900.0,
-      "cost": 9194.09,
-      "first_buy_date": "2026-11-02",
-      "hfq": 4.2712725547279,
-      "last_price": 9.9
-    },
-    "sz300867": {
-      "name": "圣元环保",
-      "kind": "stock",
-      "shares": 600.0,
-      "cost": 9506.7,
-      "first_buy_date": "2026-11-02",
-      "hfq": 1.0298406602569,
-      "last_price": 14.6
-    },
-    "sh600638": {
-      "name": "新黄浦",
-      "kind": "stock",
-      "shares": 2200.0,
-      "cost": 9825.900000000001,
-      "first_buy_date": "2026-11-02",
-      "hfq": 21.2719617997789,
-      "last_price": 3.99
+      "last_price": 12.32
     },
     "sz300932": {
       "name": "三友联众",
@@ -84,7 +30,7 @@
       "cost": 9770.7,
       "first_buy_date": "2026-11-02",
       "hfq": 3.8443168915792,
-      "last_price": 7.78
+      "last_price": 7.75
     },
     "sz001311": {
       "name": "多利科技",
@@ -93,7 +39,61 @@
       "cost": 8834.09,
       "first_buy_date": "2026-11-02",
       "hfq": 3.0247607287513,
-      "last_price": 13.96
+      "last_price": 13.73
+    },
+    "sh600969": {
+      "name": "郴电国际",
+      "kind": "stock",
+      "shares": 1200.0,
+      "cost": 9086.69,
+      "first_buy_date": "2026-12-01",
+      "hfq": 2.1157314302526,
+      "last_price": 7.52
+    },
+    "sh603257": {
+      "name": "中国瑞林",
+      "kind": "stock",
+      "shares": 200.0,
+      "cost": 8649.69,
+      "first_buy_date": "2026-12-01",
+      "hfq": 1.0171350007214,
+      "last_price": 43.38
+    },
+    "sz002846": {
+      "name": "英联股份",
+      "kind": "stock",
+      "shares": 1000.0,
+      "cost": 8714.09,
+      "first_buy_date": "2026-12-01",
+      "hfq": 2.6504352002602,
+      "last_price": 8.82
+    },
+    "sz001210": {
+      "name": "金房能源",
+      "kind": "stock",
+      "shares": 500.0,
+      "cost": 8909.09,
+      "first_buy_date": "2026-12-01",
+      "hfq": 2.6167684037312,
+      "last_price": 17.44
+    },
+    "sh603332": {
+      "name": "苏州龙杰",
+      "kind": "stock",
+      "shares": 800.0,
+      "cost": 8445.88,
+      "first_buy_date": "2026-12-01",
+      "hfq": 2.0831604599694,
+      "last_price": 10.88
+    },
+    "sz300241": {
+      "name": "瑞丰光电",
+      "kind": "stock",
+      "shares": 1800.0,
+      "cost": 9212.09,
+      "first_buy_date": "2026-12-01",
+      "hfq": 4.131919424961,
+      "last_price": 5.05
     }
   },
   "peak": 102836.05,
@@ -101,8 +101,9 @@
   "breaker_until": null,
   "dd_warn": false,
   "pending_exits": {},
-  "last_settled": "2026-11-30",
+  "last_settled": "2026-12-01",
   "executed": [
-    "2026-11-02"
+    "2026-11-02",
+    "2026-12-01"
   ]
 }
