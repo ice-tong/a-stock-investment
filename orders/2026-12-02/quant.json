@@ -1,0 +1,117 @@
+{
+  "account": "quant",
+  "strategy": "quant",
+  "strategy_version": "strategy-v1.7",
+  "trade_date": "2026-12-02",
+  "decided_on": "2026-12-01",
+  "frozen_at": "2026-12-01T20:01:59",
+  "regime": "defense",
+  "risk_state": "normal",
+  "band": {
+    "min": 0.3,
+    "max": 0.5,
+    "stock_max": 0.5
+  },
+  "equity_estimate": 93694.43,
+  "meta": {},
+  "draft_errors": [],
+  "orders": [
+    {
+      "code": "sz002148",
+      "name": "北纬科技",
+      "target_weight": 0.0,
+      "reason_type": "stop_loss",
+      "reason": "系统强制卖出：stop_loss",
+      "status": "approved",
+      "risk_notes": [
+        "强制卖出"
+      ],
+      "id": "20261202-quant-01"
+    },
+    {
+      "code": "sz002685",
+      "name": "华东重机",
+      "target_weight": 0.0,
+      "reason_type": "stop_loss",
+      "reason": "系统强制卖出：stop_loss",
+      "status": "approved",
+      "risk_notes": [
+        "强制卖出"
+      ],
+      "id": "20261202-quant-02"
+    },
+    {
+      "code": "sh605577",
+      "name": "龙版传媒",
+      "target_weight": 0.0,
+      "reason_type": "stop_loss",
+      "reason": "系统强制卖出：stop_loss",
+      "status": "approved",
+      "risk_notes": [
+        "强制卖出"
+      ],
+      "id": "20261202-quant-03"
+    },
+    {
+      "target_weight": 0.125,
+      "reason_type": "entry",
+      "risk_notes": [
+        "本周新开仓已达上限 3"
+      ],
+      "code": "sz002242",
+      "name": "九阳股份",
+      "reason": "初筛排名 1，20 日风险调整动量 0.80",
+      "status": "rejected",
+      "id": "20261202-quant-04"
+    },
+    {
+      "target_weight": 0.1249,
+      "reason_type": "entry",
+      "risk_notes": [
+        "按单票上限/单笔风险 1% 下调至 12.5%",
+        "本周新开仓已达上限 3"
+      ],
+      "code": "sz300324",
+      "name": "旋极信息",
+      "reason": "初筛排名 2，20 日风险调整动量 0.56",
+      "status": "rejected",
+      "id": "20261202-quant-05"
+    },
+    {
+      "target_weight": 0.125,
+      "reason_type": "entry",
+      "risk_notes": [
+        "本周新开仓已达上限 3"
+      ],
+      "code": "sh603236",
+      "name": "移远通信",
+      "reason": "初筛排名 3，20 日风险调整动量 0.47",
+      "status": "rejected",
+      "id": "20261202-quant-06"
+    },
+    {
+      "target_weight": 0.125,
+      "reason_type": "entry",
+      "risk_notes": [
+        "本周新开仓已达上限 3"
+      ],
+      "code": "sz300613",
+      "name": "富瀚微",
+      "reason": "初筛排名 4，20 日风险调整动量 0.36",
+      "status": "rejected",
+      "id": "20261202-quant-07"
+    },
+    {
+      "code": "sh510300",
+      "name": "沪深300ETF",
+      "target_weight": 0.5,
+      "reason_type": "park",
+      "reason": "底仓 ETF：闲置资金停泊",
+      "status": "approved",
+      "risk_notes": [
+        "市场状态 defense，风控状态 normal，总仓位区间 30%-50%"
+      ],
+      "id": "20261202-quant-08"
+    }
+  ]
+}

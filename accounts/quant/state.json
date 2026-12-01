@@ -14,8 +14,8 @@
       "first_buy_date": "2026-11-27",
       "hfq": 1.0,
       "last_buy_date": "2026-12-01",
-      "last_price": 4.154,
-      "high_close": 4.162
+      "last_price": 4.183,
+      "high_close": 4.183
     },
     "sz002148": {
       "name": "北纬科技",
@@ -26,7 +26,7 @@
       "first_buy_date": "2026-11-30",
       "hfq": 10.6259569980494,
       "last_buy_date": "2026-11-30",
-      "last_price": 11.02,
+      "last_price": 9.92,
       "stop_price": 10.264,
       "high_close": 11.02
     },
@@ -39,7 +39,7 @@
       "first_buy_date": "2026-11-30",
       "hfq": 2.9006695990003,
       "last_buy_date": "2026-11-30",
-      "last_price": 8.26,
+      "last_price": 7.43,
       "stop_price": 7.546,
       "high_close": 8.26
     },
@@ -52,7 +52,7 @@
       "first_buy_date": "2026-11-30",
       "hfq": 1.0546406938702,
       "last_buy_date": "2026-11-30",
-      "last_price": 21.24,
+      "last_price": 19.15,
       "stop_price": 19.792,
       "high_close": 21.24
     }
@@ -61,8 +61,12 @@
   "halted": false,
   "breaker_until": null,
   "dd_warn": false,
-  "pending_exits": {},
-  "last_settled": "2026-11-30",
+  "pending_exits": {
+    "sz002148": "stop_loss",
+    "sz002685": "stop_loss",
+    "sh605577": "stop_loss"
+  },
+  "last_settled": "2026-12-01",
   "executed": [
     "2026-10-26",
     "2026-10-27",
