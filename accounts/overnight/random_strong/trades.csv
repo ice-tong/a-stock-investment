@@ -101,3 +101,7 @@ date,account,order_id,code,name,side,shares,price,amount,commission,stamp_tax,tr
 2026-12-01,overnight/random_strong,20261130-overnight_random_strong-sz301218,sz301218,华是科技,sell,200,87.99,17598.0,5,8.8,0.18,0.0,-193.16,,True,overnight_exit,open_auction,
 2026-12-01,overnight/random_strong,20261130-overnight_random_strong-sh688020,sh688020,方邦股份,sell,200,69.95,13990.0,5,7.0,0.14,0.0,-227.28,,True,overnight_exit,open_auction,
 2026-12-01,overnight/random_strong,20261130-overnight_random_strong-sz301093,sz301093,华兰股份,sell,400,49.29,19716.0,5,9.86,0.2,0.0,-220.26,,True,overnight_exit,open_auction,
+2026-12-02,overnight/random_strong,20261202-overnight_random_strong-sh603000,sh603000,人民网,buy,1200,15.77,18924.0,5,0.0,0.19,0.0,,True,,overnight_entry,close_auction,
+2026-12-02,overnight/random_strong,20261202-overnight_random_strong-sh600584,sh600584,长电科技,buy,300,62.32,18696.0,5,0.0,0.19,0.0,,True,,overnight_entry,close_auction,
+2026-12-02,overnight/random_strong,20261202-overnight_random_strong-sh688609,sh688609,九联科技,buy,2300,8.27,19021.0,5,0.0,0.19,0.0,,True,,overnight_entry,close_auction,
+2026-12-02,overnight/random_strong,20261202-overnight_random_strong-sz301313,sz301313,凡拓数创,buy,200,95.22,19044.0,5,0.0,0.19,0.0,,True,,overnight_entry,close_auction,
