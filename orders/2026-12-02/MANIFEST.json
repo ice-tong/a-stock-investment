@@ -18,5 +18,21 @@
   "random": {
     "sha256": "8b5efd7246b0c0ca2c915891021ee8cb215833d059f187c503fed66b8e9a6811",
     "frozen_at": "2026-12-01T20:01:59"
+  },
+  "overnight_agent": {
+    "sha256": "5dc85628cd5923966181cc08aeb2be215942e08482553ebede9363a43fd6f97f",
+    "frozen_at": "2026-12-02T14:56:51"
+  },
+  "overnight_quant": {
+    "sha256": "5350c6061b66f837e06c1d5edfd193a5dac4f92d91db036b30fa82a65810eab5",
+    "frozen_at": "2026-12-02T14:56:52"
+  },
+  "overnight_random": {
+    "sha256": "50fdc2e273e90e6448cca6ccff3b34f87051eda9410d3645e7ac5dd051a40a08",
+    "frozen_at": "2026-12-02T14:56:53"
+  },
+  "overnight_random_strong": {
+    "sha256": "bcc55a5cd24e4fa82a802769a8e7d912ca7166b1ff6fc803340fdd97966916f7",
+    "frozen_at": "2026-12-02T14:56:54"
   }
 }
