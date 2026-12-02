@@ -1,0 +1,42 @@
+{
+  "account": "main",
+  "strategy": "agent",
+  "strategy_version": "strategy-v1.7",
+  "trade_date": "2026-12-03",
+  "decided_on": "2026-12-02",
+  "frozen_at": "2026-12-02T20:01:32",
+  "regime": "defense",
+  "risk_state": "normal",
+  "band": {
+    "min": 0.3,
+    "max": 0.5,
+    "stock_max": 0.5
+  },
+  "equity_estimate": 98726.41,
+  "meta": {
+    "tool": "workbuddy",
+    "model": "Tencent Hunyuan Hy",
+    "written_at": "2026-12-02T19:20:00",
+    "decided_on": "2026-12-02"
+  },
+  "draft_errors": [],
+  "orders": [
+    {
+      "target_weight": 0.0325,
+      "reason_type": "exit",
+      "risk_notes": [],
+      "code": "sh601607",
+      "name": "上海医药",
+      "reason": "证伪③第2日+昨晚预案减半线明确跌破：收16.060<16.20(真实MA120 16.243)、盘中最低15.98<16.08减半线；技术代理减半/中(空头排列、相对沪深300近5日超额-5.6%、主力同花顺净流出3174万、MACD绿柱扩大无止跌)、事件代理持有/中(三真空无利空但beta归因不成立、医药商业板块+0.38%上涨个股跑输1.1pct)——双代理分歧取更谨慎者，减半卖200股留200股应对第3日反抽与Vitaco未定价预期差，不清仓；12-03收盘仍<16.20则清仓剩余",
+      "confidence": "中",
+      "channels": "holding",
+      "falsify": [
+        "收盘跌破16.20(MA120实测16.243)且3日未收回",
+        "收盘跌破15.19固定止损",
+        "2026年报扣非归母同比转负"
+      ],
+      "status": "approved",
+      "id": "20261203-main-01"
+    }
+  ]
+}
