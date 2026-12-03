@@ -99,3 +99,7 @@ date,account,order_id,code,name,side,shares,price,amount,commission,stamp_tax,tr
 2026-12-02,overnight/quant,20261202-overnight_quant-sh600467,sh600467,好当家,buy,4900,3.91,19159.0,5,0.0,0.19,0.0,,True,,overnight_entry,close_auction,
 2026-12-02,overnight/quant,20261202-overnight_quant-sh688603,sh688603,天承科技,buy,200,84.94,16988.0,5,0.0,0.17,0.0,,True,,overnight_entry,close_auction,
 2026-12-02,overnight/quant,20261202-overnight_quant-sz002579,sz002579,中京电子,buy,800,22.37,17896.0,5,0.0,0.18,0.0,,True,,overnight_entry,close_auction,
+2026-12-03,overnight/quant,20261202-overnight_quant-sh603960,sh603960,克来机电,sell,800,21.74,17392.0,5,8.7,0.17,0.0,-747.05,,True,overnight_exit,open_auction,
+2026-12-03,overnight/quant,20261202-overnight_quant-sh600467,sh600467,好当家,sell,4900,3.81,18669.0,5,9.33,0.19,0.0,-509.71,,True,overnight_exit,open_auction,
+2026-12-03,overnight/quant,20261202-overnight_quant-sh688603,sh688603,天承科技,sell,200,83.6,16720.0,5,8.36,0.17,0.0,-286.7,,True,overnight_exit,open_auction,
+2026-12-03,overnight/quant,20261202-overnight_quant-sz002579,sz002579,中京电子,sell,800,22.4,17920.0,5,8.96,0.18,0.0,4.68,,True,overnight_exit,open_auction,

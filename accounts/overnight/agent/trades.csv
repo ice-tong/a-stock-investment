@@ -18,3 +18,4 @@ date,account,order_id,code,name,side,shares,price,amount,commission,stamp_tax,tr
 2026-12-01,overnight/agent,20261130-overnight_agent-sz002463,sz002463,沪电股份,sell,100,93.0,9300.0,5,4.65,0.09,0.0,-304.84,,True,overnight_exit,open_auction,
 2026-12-01,overnight/agent,20261130-overnight_agent-sz000977,sz000977,浪潮信息,sell,100,49.14,4914.0,5,2.46,0.05,0.0,-74.56,,True,overnight_exit,open_auction,
 2026-12-02,overnight/agent,20261202-overnight_agent-sz301165,sz301165,锐捷网络,buy,100,84.53,8453.0,5,0.0,0.08,0.0,,True,,overnight_entry,close_auction,
+2026-12-03,overnight/agent,20261202-overnight_agent-sz301165,sz301165,锐捷网络,sell,100,83.88,8388.0,5,4.19,0.08,0.0,-79.35,,True,overnight_exit,open_auction,

@@ -105,3 +105,7 @@ date,account,order_id,code,name,side,shares,price,amount,commission,stamp_tax,tr
 2026-12-02,overnight/random,20261202-overnight_random-sh603005,sh603005,晶方科技,buy,1000,22.58,22580.0,5.65,0.0,0.23,0.0,,True,,overnight_entry,close_auction,
 2026-12-02,overnight/random,20261202-overnight_random-sz300459,sz300459,汤姆猫,buy,6600,3.43,22638.0,5.66,0.0,0.23,0.0,,True,,overnight_entry,close_auction,
 2026-12-02,overnight/random,20261202-overnight_random-sh688472,sh688472,阿特斯,buy,3100,7.16,22196.0,5.55,0.0,0.22,0.0,,True,,overnight_entry,close_auction,
+2026-12-03,overnight/random,20261202-overnight_random-sh603883,sh603883,老百姓,sell,1500,14.89,22335.0,5.58,11.17,0.22,0.0,-7.77,,True,overnight_exit,open_auction,
+2026-12-03,overnight/random,20261202-overnight_random-sh603005,sh603005,晶方科技,sell,1000,22.32,22320.0,5.58,11.16,0.22,0.0,-282.84,,True,overnight_exit,open_auction,
+2026-12-03,overnight/random,20261202-overnight_random-sz300459,sz300459,汤姆猫,sell,6600,3.4,22440.0,5.61,11.22,0.22,0.0,-220.94,,True,overnight_exit,open_auction,
+2026-12-03,overnight/random,20261202-overnight_random-sh688472,sh688472,阿特斯,sell,3100,7.11,22041.0,5.51,11.02,0.22,0.0,-177.52,,True,overnight_exit,open_auction,
