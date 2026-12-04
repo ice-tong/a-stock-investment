@@ -6,3 +6,5 @@ date,account,order_id,code,name,side,shares,price,amount,commission,stamp_tax,tr
 2026-11-23,main,20261123-main-01,sh511360,短融ETF海富通,buy,100.0,114.251,11425.1,5,0.0,0.0,5.7,,True,,entry,minute,
 2026-11-23,main,20261123-main-02,sh511220,城投债ETF海富通,buy,900.0,10.385,9346.5,5,0.0,0.0,4.5,,True,,entry,minute,
 2026-12-03,main,20261203-main-01,sh601607,上海医药,sell,200.0,15.918,3183.6,5,1.59,0.03,6.4,-138.16,,False,exit,minute,
+2026-12-04,main,20261204-main-01,sh601607,上海医药,sell,200.0,15.778,3155.6,5,1.58,0.03,6.4,-166.14,,True,exit,minute,
+2026-12-04,main,20261204-main-02,sh510300,沪深300ETF,buy,1700.0,4.082,6939.4,5,0.0,0.0,3.4,,False,,park,minute,
