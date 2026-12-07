@@ -50,3 +50,7 @@ date,account,order_id,code,name,side,shares,price,amount,commission,stamp_tax,tr
 2026-12-02,quant,20261202-quant-02,sz002685,华东重机,sell,1400.0,7.532,10544.8,5,5.27,0.11,11.2,-947.89,,True,stop_loss,minute,
 2026-12-02,quant,20261202-quant-03,sh605577,龙版传媒,sell,500.0,19.431,9715.5,5,4.86,0.1,19.5,-1051.07,,True,stop_loss,minute,
 2026-12-02,quant,20261202-quant-08,sh510300,沪深300ETF,buy,7700.0,4.155,31993.5,8.0,0.0,0.0,15.4,,False,,park,minute,
+2026-12-07,quant,20261207-quant-05,sh510300,沪深300ETF,sell,8400.0,4.068,34171.2,8.54,0.0,0.0,16.8,-748.97,,False,park,minute,
+2026-12-07,quant,20261207-quant-01,sz300324,旋极信息,buy,1800.0,6.326,11386.8,5,0.0,0.11,10.8,,True,,entry,minute,
+2026-12-07,quant,20261207-quant-02,sz000530,冰山冷热,buy,900.0,11.632,10468.8,5,0.0,0.1,10.8,,True,,entry,minute,
+2026-12-07,quant,20261207-quant-03,sh601398,工商银行,buy,1200.0,9.039,10846.8,5,0.0,0.11,10.8,,True,,entry,minute,
