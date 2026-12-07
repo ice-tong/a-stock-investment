@@ -12,7 +12,7 @@
       "cost": 8611.49,
       "first_buy_date": "2026-11-02",
       "hfq": 2.2653671990293,
-      "last_price": 12.82
+      "last_price": 12.67
     },
     "sz301408": {
       "name": "华人健康",
@@ -21,7 +21,7 @@
       "cost": 9520.9,
       "first_buy_date": "2026-11-02",
       "hfq": 1.0236976995144,
-      "last_price": 11.93
+      "last_price": 12.02
     },
     "sz300932": {
       "name": "三友联众",
@@ -30,7 +30,7 @@
       "cost": 9770.7,
       "first_buy_date": "2026-11-02",
       "hfq": 3.8443168915792,
-      "last_price": 7.37
+      "last_price": 7.17
     },
     "sz001311": {
       "name": "多利科技",
@@ -39,7 +39,7 @@
       "cost": 8834.09,
       "first_buy_date": "2026-11-02",
       "hfq": 3.0247607287513,
-      "last_price": 13.3
+      "last_price": 13.14
     },
     "sh600969": {
       "name": "郴电国际",
@@ -48,7 +48,7 @@
       "cost": 9086.69,
       "first_buy_date": "2026-12-01",
       "hfq": 2.1157314302526,
-      "last_price": 7.46
+      "last_price": 7.29
     },
     "sh603257": {
       "name": "中国瑞林",
@@ -57,7 +57,7 @@
       "cost": 8649.69,
       "first_buy_date": "2026-12-01",
       "hfq": 1.0171350007214,
-      "last_price": 41.69
+      "last_price": 41.15
     },
     "sz002846": {
       "name": "英联股份",
@@ -66,7 +66,7 @@
       "cost": 8714.09,
       "first_buy_date": "2026-12-01",
       "hfq": 2.6504352002602,
-      "last_price": 8.61
+      "last_price": 8.55
     },
     "sz001210": {
       "name": "金房能源",
@@ -75,7 +75,7 @@
       "cost": 8909.09,
       "first_buy_date": "2026-12-01",
       "hfq": 2.6167684037312,
-      "last_price": 16.59
+      "last_price": 16.34
     },
     "sh603332": {
       "name": "苏州龙杰",
@@ -84,7 +84,7 @@
       "cost": 8445.88,
       "first_buy_date": "2026-12-01",
       "hfq": 2.0831604599694,
-      "last_price": 11.1
+      "last_price": 10.66
     },
     "sz300241": {
       "name": "瑞丰光电",
@@ -93,7 +93,7 @@
       "cost": 9212.09,
       "first_buy_date": "2026-12-01",
       "hfq": 4.131919424961,
-      "last_price": 4.84
+      "last_price": 4.77
     }
   },
   "peak": 102836.05,
@@ -101,7 +101,7 @@
   "breaker_until": null,
   "dd_warn": false,
   "pending_exits": {},
-  "last_settled": "2026-12-04",
+  "last_settled": "2026-12-07",
   "executed": [
     "2026-11-02",
     "2026-12-01"
