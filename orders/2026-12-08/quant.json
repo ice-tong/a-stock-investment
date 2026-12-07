@@ -1,0 +1,56 @@
+{
+  "account": "quant",
+  "strategy": "quant",
+  "strategy_version": "strategy-v1.7",
+  "trade_date": "2026-12-08",
+  "decided_on": "2026-12-07",
+  "frozen_at": "2026-12-07T20:02:03",
+  "regime": "defense",
+  "risk_state": "normal",
+  "band": {
+    "min": 0.3,
+    "max": 0.5,
+    "stock_max": 0.5
+  },
+  "equity_estimate": 92400.4,
+  "meta": {},
+  "draft_errors": [],
+  "orders": [
+    {
+      "target_weight": 0.0,
+      "reason_type": "exit",
+      "risk_notes": [
+        "未满最短持有期 3 个交易日"
+      ],
+      "code": "sz000530",
+      "name": "冰山冷热",
+      "reason": "跌出初筛排名前 12 或不再符合条件",
+      "status": "rejected",
+      "id": "20261208-quant-01"
+    },
+    {
+      "target_weight": 0.125,
+      "reason_type": "entry",
+      "risk_notes": [
+        "本周新开仓已达上限 3"
+      ],
+      "code": "sh600410",
+      "name": "华胜天成",
+      "reason": "初筛排名 1，20 日风险调整动量 1.64",
+      "status": "rejected",
+      "id": "20261208-quant-02"
+    },
+    {
+      "target_weight": 0.125,
+      "reason_type": "entry",
+      "risk_notes": [
+        "本周新开仓已达上限 3"
+      ],
+      "code": "sz002685",
+      "name": "华东重机",
+      "reason": "初筛排名 2，20 日风险调整动量 0.71",
+      "status": "rejected",
+      "id": "20261208-quant-03"
+    }
+  ]
+}
