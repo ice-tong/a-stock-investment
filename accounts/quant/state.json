@@ -14,7 +14,7 @@
       "first_buy_date": "2026-11-27",
       "hfq": 1.0,
       "last_buy_date": "2026-12-02",
-      "last_price": 4.08,
+      "last_price": 4.063,
       "high_close": 4.183
     },
     "sz300324": {
@@ -26,9 +26,9 @@
       "first_buy_date": "2026-12-07",
       "hfq": 25.032748214956,
       "last_buy_date": "2026-12-07",
-      "last_price": 6.21,
+      "last_price": 6.77,
       "stop_price": 5.823,
-      "high_close": 6.21
+      "high_close": 6.77
     },
     "sz000530": {
       "name": "冰山冷热",
@@ -39,7 +39,7 @@
       "first_buy_date": "2026-12-07",
       "hfq": 10.9831077709184,
       "last_buy_date": "2026-12-07",
-      "last_price": 11.62,
+      "last_price": 11.61,
       "stop_price": 10.707,
       "high_close": 11.62
     },
@@ -52,7 +52,7 @@
       "first_buy_date": "2026-12-07",
       "hfq": 2.6131857049871,
       "last_buy_date": "2026-12-07",
-      "last_price": 9.05,
+      "last_price": 8.9,
       "stop_price": 8.32,
       "high_close": 9.05
     }
@@ -62,7 +62,7 @@
   "breaker_until": null,
   "dd_warn": false,
   "pending_exits": {},
-  "last_settled": "2026-12-07",
+  "last_settled": "2026-12-08",
   "executed": [
     "2026-10-26",
     "2026-10-27",
