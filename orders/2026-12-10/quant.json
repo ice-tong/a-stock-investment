@@ -1,0 +1,91 @@
+{
+  "account": "quant",
+  "strategy": "quant",
+  "strategy_version": "strategy-v1.7",
+  "trade_date": "2026-12-10",
+  "decided_on": "2026-12-09",
+  "frozen_at": "2026-12-09T20:01:26",
+  "regime": "defense",
+  "risk_state": "normal",
+  "band": {
+    "min": 0.3,
+    "max": 0.5,
+    "stock_max": 0.5
+  },
+  "equity_estimate": 91639.8,
+  "meta": {},
+  "draft_errors": [],
+  "orders": [
+    {
+      "code": "sz000530",
+      "name": "冰山冷热",
+      "target_weight": 0.0,
+      "reason_type": "stop_loss",
+      "reason": "系统强制卖出：stop_loss",
+      "status": "approved",
+      "risk_notes": [
+        "强制卖出"
+      ],
+      "id": "20261210-quant-01"
+    },
+    {
+      "target_weight": 0.0,
+      "reason_type": "exit",
+      "risk_notes": [],
+      "code": "sh601398",
+      "name": "工商银行",
+      "reason": "跌出初筛排名前 12 或不再符合条件",
+      "status": "approved",
+      "id": "20261210-quant-02"
+    },
+    {
+      "target_weight": 0.125,
+      "reason_type": "entry",
+      "risk_notes": [
+        "按单票上限/单笔风险 1% 下调至 12.5%",
+        "本周新开仓已达上限 3"
+      ],
+      "code": "sh600410",
+      "name": "华胜天成",
+      "reason": "初筛排名 1，20 日风险调整动量 1.54",
+      "status": "rejected",
+      "id": "20261210-quant-03"
+    },
+    {
+      "target_weight": 0.125,
+      "reason_type": "entry",
+      "risk_notes": [
+        "本周新开仓已达上限 3"
+      ],
+      "code": "sz000158",
+      "name": "常山北明",
+      "reason": "初筛排名 2，20 日风险调整动量 1.43",
+      "status": "rejected",
+      "id": "20261210-quant-04"
+    },
+    {
+      "target_weight": 0.125,
+      "reason_type": "entry",
+      "risk_notes": [
+        "本周新开仓已达上限 3"
+      ],
+      "code": "sz002197",
+      "name": "证通电子",
+      "reason": "初筛排名 3，20 日风险调整动量 0.95",
+      "status": "rejected",
+      "id": "20261210-quant-05"
+    },
+    {
+      "code": "sh510300",
+      "name": "沪深300ETF",
+      "target_weight": 0.3739,
+      "reason_type": "park",
+      "reason": "底仓 ETF：闲置资金停泊",
+      "status": "approved",
+      "risk_notes": [
+        "市场状态 defense，风控状态 normal，总仓位区间 30%-50%"
+      ],
+      "id": "20261210-quant-06"
+    }
+  ]
+}
