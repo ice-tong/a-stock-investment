@@ -2,19 +2,19 @@
   "name": "quant",
   "strategy": "quant",
   "initial_cash": 100000,
-  "cash": 48480.399999999936,
+  "cash": 46711.43999999994,
   "start_date": "2026-10-23",
   "positions": {
     "sh510300": {
       "name": "沪深300ETF",
       "kind": "etf",
       "role": "park",
-      "shares": 2800.0,
-      "cost": 11637.208333333336,
+      "shares": 8400.0,
+      "cost": 34591.74833333334,
       "first_buy_date": "2026-11-27",
       "hfq": 1.0,
-      "last_buy_date": "2026-12-02",
-      "last_price": 4.088,
+      "last_buy_date": "2026-12-10",
+      "last_price": 4.096,
       "high_close": 4.183
     },
     "sz300324": {
@@ -29,32 +29,6 @@
       "last_price": 6.42,
       "stop_price": 5.823,
       "high_close": 6.77
-    },
-    "sz000530": {
-      "name": "冰山冷热",
-      "kind": "stock",
-      "role": "stock",
-      "shares": 900.0,
-      "cost": 10473.9,
-      "first_buy_date": "2026-12-07",
-      "hfq": 10.9831077709184,
-      "last_buy_date": "2026-12-07",
-      "last_price": 10.65,
-      "stop_price": 10.707,
-      "high_close": 11.62
-    },
-    "sh601398": {
-      "name": "工商银行",
-      "kind": "stock",
-      "role": "stock",
-      "shares": 1200.0,
-      "cost": 10851.91,
-      "first_buy_date": "2026-12-07",
-      "hfq": 2.6131857049871,
-      "last_buy_date": "2026-12-07",
-      "last_price": 8.81,
-      "stop_price": 8.32,
-      "high_close": 9.05
     }
   },
   "peak": 100230.33999999997,
@@ -96,6 +70,7 @@
     "2026-12-04",
     "2026-12-07",
     "2026-12-08",
-    "2026-12-09"
+    "2026-12-09",
+    "2026-12-10"
   ]
 }

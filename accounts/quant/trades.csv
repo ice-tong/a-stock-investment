@@ -54,3 +54,6 @@ date,account,order_id,code,name,side,shares,price,amount,commission,stamp_tax,tr
 2026-12-07,quant,20261207-quant-01,sz300324,旋极信息,buy,1800.0,6.326,11386.8,5,0.0,0.11,10.8,,True,,entry,minute,
 2026-12-07,quant,20261207-quant-02,sz000530,冰山冷热,buy,900.0,11.632,10468.8,5,0.0,0.1,10.8,,True,,entry,minute,
 2026-12-07,quant,20261207-quant-03,sh601398,工商银行,buy,1200.0,9.039,10846.8,5,0.0,0.11,10.8,,True,,entry,minute,
+2026-12-10,quant,20261210-quant-01,sz000530,冰山冷热,sell,900.0,11.708,10537.2,5,5.27,0.11,10.8,52.92,,True,stop_loss,minute,
+2026-12-10,quant,20261210-quant-02,sh601398,工商银行,sell,1200.0,8.891,10669.2,5,5.33,0.11,10.8,-193.15,,True,exit,minute,
+2026-12-10,quant,20261210-quant-06,sh510300,沪深300ETF,buy,5600.0,4.098,22948.8,5.74,0.0,0.0,11.2,,False,,park,minute,
