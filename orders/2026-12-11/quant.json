@@ -1,0 +1,56 @@
+{
+  "account": "quant",
+  "strategy": "quant",
+  "strategy_version": "strategy-v1.7",
+  "trade_date": "2026-12-11",
+  "decided_on": "2026-12-10",
+  "frozen_at": "2026-12-10T20:01:36",
+  "regime": "defense",
+  "risk_state": "normal",
+  "band": {
+    "min": 0.3,
+    "max": 0.5,
+    "stock_max": 0.5
+  },
+  "equity_estimate": 92213.04,
+  "meta": {},
+  "draft_errors": [],
+  "orders": [
+    {
+      "target_weight": 0.125,
+      "reason_type": "entry",
+      "risk_notes": [
+        "本周新开仓已达上限 3"
+      ],
+      "code": "sz000158",
+      "name": "常山北明",
+      "reason": "初筛排名 1，20 日风险调整动量 1.53",
+      "status": "rejected",
+      "id": "20261211-quant-01"
+    },
+    {
+      "target_weight": 0.125,
+      "reason_type": "entry",
+      "risk_notes": [
+        "本周新开仓已达上限 3"
+      ],
+      "code": "sh600410",
+      "name": "华胜天成",
+      "reason": "初筛排名 2，20 日风险调整动量 1.32",
+      "status": "rejected",
+      "id": "20261211-quant-02"
+    },
+    {
+      "target_weight": 0.125,
+      "reason_type": "entry",
+      "risk_notes": [
+        "本周新开仓已达上限 3"
+      ],
+      "code": "sz002197",
+      "name": "证通电子",
+      "reason": "初筛排名 3，20 日风险调整动量 1.03",
+      "status": "rejected",
+      "id": "20261211-quant-03"
+    }
+  ]
+}

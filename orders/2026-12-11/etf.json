@@ -1,0 +1,19 @@
+{
+  "account": "etf",
+  "strategy": "etf",
+  "strategy_version": "strategy-v1.7",
+  "trade_date": "2026-12-11",
+  "decided_on": "2026-12-10",
+  "frozen_at": "2026-12-10T20:01:36",
+  "regime": "defense",
+  "risk_state": "normal",
+  "band": {
+    "min": 0.3,
+    "max": 0.5,
+    "stock_max": 0.5
+  },
+  "equity_estimate": 97672.52,
+  "meta": {},
+  "draft_errors": [],
+  "orders": []
+}
