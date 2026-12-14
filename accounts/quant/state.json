@@ -2,33 +2,56 @@
   "name": "quant",
   "strategy": "quant",
   "initial_cash": 100000,
-  "cash": 46711.43999999994,
+  "cash": 47741.40999999993,
   "start_date": "2026-10-23",
   "positions": {
     "sh510300": {
       "name": "沪深300ETF",
       "kind": "etf",
       "role": "park",
-      "shares": 8400.0,
-      "cost": 34591.74833333334,
+      "shares": 2700.0,
+      "cost": 11118.776249999999,
       "first_buy_date": "2026-11-27",
       "hfq": 1.0,
       "last_buy_date": "2026-12-10",
       "last_price": 4.093,
       "high_close": 4.183
     },
-    "sz300324": {
-      "name": "旋极信息",
+    "sz000158": {
+      "name": "常山北明",
       "kind": "stock",
       "role": "stock",
-      "shares": 1800.0,
-      "cost": 11391.91,
-      "first_buy_date": "2026-12-07",
-      "hfq": 25.032748214956,
-      "last_buy_date": "2026-12-07",
-      "last_price": 5.22,
-      "stop_price": 5.823,
-      "high_close": 6.77
+      "shares": 400.0,
+      "cost": 9879.1,
+      "first_buy_date": "2026-12-14",
+      "hfq": 2.9607187926255,
+      "last_buy_date": "2026-12-14",
+      "last_price": 24.66,
+      "stop_price": 22.722
+    },
+    "sz002642": {
+      "name": "荣联科技",
+      "kind": "stock",
+      "role": "stock",
+      "shares": 800.0,
+      "cost": 10952.31,
+      "first_buy_date": "2026-12-14",
+      "hfq": 4.6316173523564,
+      "last_buy_date": "2026-12-14",
+      "last_price": 13.67,
+      "stop_price": 12.595
+    },
+    "sz002197": {
+      "name": "证通电子",
+      "kind": "stock",
+      "role": "stock",
+      "shares": 1100.0,
+      "cost": 10565.11,
+      "first_buy_date": "2026-12-14",
+      "hfq": 4.0908752960767,
+      "last_buy_date": "2026-12-14",
+      "last_price": 9.59,
+      "stop_price": 8.836
     }
   },
   "peak": 100230.33999999997,
@@ -72,6 +95,7 @@
     "2026-12-08",
     "2026-12-09",
     "2026-12-10",
-    "2026-12-11"
+    "2026-12-11",
+    "2026-12-14"
   ]
 }
