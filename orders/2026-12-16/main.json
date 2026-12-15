@@ -1,0 +1,24 @@
+{
+  "account": "main",
+  "strategy": "agent",
+  "strategy_version": "strategy-v1.7",
+  "trade_date": "2026-12-16",
+  "decided_on": "2026-12-15",
+  "frozen_at": "2026-12-15T20:01:53",
+  "regime": "defense",
+  "risk_state": "normal",
+  "band": {
+    "min": 0.3,
+    "max": 0.5,
+    "stock_max": 0.5
+  },
+  "equity_estimate": 98144.18,
+  "meta": {
+    "tool": "workbuddy",
+    "model": "Tencent Hunyuan Hy",
+    "written_at": "2026-12-15T19:15:05",
+    "decided_on": "2026-12-15"
+  },
+  "draft_errors": [],
+  "orders": []
+}

@@ -1,0 +1,22 @@
+{
+  "etf": {
+    "sha256": "a469bdded9120b66cff4ce24621b67410d6a304b26477913a742b57e1eacd051",
+    "frozen_at": "2026-12-15T20:01:53"
+  },
+  "etf_band": {
+    "sha256": "77bda93ba766cd09ab9dc8b89d1e93519853a4c150b8147e22d96a9bcc4c39aa",
+    "frozen_at": "2026-12-15T20:01:53"
+  },
+  "main": {
+    "sha256": "89b6db4ea7ab52ffea020d1a4bbece2df29c46171e6ab036e2f0b2d67fa91b61",
+    "frozen_at": "2026-12-15T20:01:53"
+  },
+  "quant": {
+    "sha256": "27e9418ff0c8c8e61c46e42c45881271caaecd983aa6549a71c71a3056b2212a",
+    "frozen_at": "2026-12-15T20:01:53"
+  },
+  "random": {
+    "sha256": "4e256b2cdc7cbd3aae26f10f425353fb6aebb1150a19d6d7cee2869ae79a04a6",
+    "frozen_at": "2026-12-15T20:01:53"
+  }
+}
