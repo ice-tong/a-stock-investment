@@ -2,22 +2,9 @@
   "name": "random",
   "strategy": "random",
   "initial_cash": 100000,
-  "cash": 52982.11999999997,
+  "cash": 50272.369999999966,
   "start_date": "2026-10-23",
   "positions": {
-    "sh600900": {
-      "name": "长江电力",
-      "kind": "stock",
-      "role": "stock",
-      "shares": 400.0,
-      "cost": 12217.12,
-      "first_buy_date": "2026-11-17",
-      "hfq": 3.9287540492179,
-      "last_buy_date": "2026-11-17",
-      "last_price": 30.62,
-      "stop_price": 28.099,
-      "high_close": 31.96
-    },
     "sh601088": {
       "name": "中国神华",
       "kind": "stock",
@@ -56,6 +43,29 @@
       "last_price": 7.32,
       "stop_price": 7.288,
       "high_close": 8.02
+    },
+    "sz300017": {
+      "name": "网宿科技",
+      "kind": "stock",
+      "role": "stock",
+      "shares": 600.0,
+      "cost": 10467.300000000001,
+      "first_buy_date": "2026-12-16",
+      "hfq": 25.6724884467241,
+      "last_buy_date": "2026-12-16",
+      "last_price": 17.42,
+      "stop_price": 16.05
+    },
+    "sh510300": {
+      "name": "沪深300ETF",
+      "kind": "etf",
+      "role": "park",
+      "shares": 1100.0,
+      "cost": 4490.8,
+      "first_buy_date": "2026-12-16",
+      "hfq": 1.0,
+      "last_buy_date": "2026-12-16",
+      "last_price": 4.076
     }
   },
   "peak": 100558.60999999999,
@@ -99,6 +109,7 @@
     "2026-12-10",
     "2026-12-11",
     "2026-12-14",
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-16"
   ]
 }

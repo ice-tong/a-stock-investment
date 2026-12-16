@@ -15,3 +15,6 @@ date,account,order_id,code,name,side,shares,price,amount,commission,stamp_tax,tr
 2026-11-24,random,20261124-random-04,sh601088,中国神华,buy,200.0,50.921,10184.2,5,0.0,0.1,10.2,,True,,entry,minute,
 2026-11-24,random,20261124-random-05,sz000001,平安银行,buy,900.0,12.302,11071.8,5,0.0,0.11,10.8,,True,,entry,minute,
 2026-11-24,random,20261124-random-06,sh601288,农业银行,buy,1500.0,7.918,11877.0,5,0.0,0.12,12.0,,True,,entry,minute,
+2026-12-16,random,20261216-random-01,sh600900,长江电力,sell,400.0,30.649,12259.6,5,6.13,0.12,12.4,31.23,,True,exit,minute,
+2026-12-16,random,20261216-random-02,sz300017,网宿科技,buy,600.0,17.437,10462.2,5,0.0,0.1,10.2,,True,,entry,minute,
+2026-12-16,random,20261216-random-03,sh510300,沪深300ETF,buy,1100.0,4.078,4485.8,5,0.0,0.0,2.2,,True,,park,minute,

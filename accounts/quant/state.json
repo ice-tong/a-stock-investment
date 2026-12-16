@@ -2,19 +2,19 @@
   "name": "quant",
   "strategy": "quant",
   "initial_cash": 100000,
-  "cash": 47741.40999999993,
+  "cash": 25610.529999999926,
   "start_date": "2026-10-23",
   "positions": {
     "sh510300": {
       "name": "沪深300ETF",
       "kind": "etf",
       "role": "park",
-      "shares": 2700.0,
-      "cost": 11118.776249999999,
+      "shares": 10300.0,
+      "cost": 42119.32625,
       "first_buy_date": "2026-11-27",
       "hfq": 1.0,
-      "last_buy_date": "2026-12-10",
-      "last_price": 4.07,
+      "last_buy_date": "2026-12-16",
+      "last_price": 4.076,
       "high_close": 4.183
     },
     "sz000158": {
@@ -42,19 +42,6 @@
       "last_price": 12.44,
       "stop_price": 12.595,
       "high_close": 13.82
-    },
-    "sz002197": {
-      "name": "证通电子",
-      "kind": "stock",
-      "role": "stock",
-      "shares": 1100.0,
-      "cost": 10565.11,
-      "first_buy_date": "2026-12-14",
-      "hfq": 4.0908752960767,
-      "last_buy_date": "2026-12-14",
-      "last_price": 8.63,
-      "stop_price": 8.836,
-      "high_close": 9.59
     }
   },
   "peak": 100230.33999999997,
@@ -102,6 +89,7 @@
     "2026-12-10",
     "2026-12-11",
     "2026-12-14",
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-16"
   ]
 }
