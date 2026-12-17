@@ -1,0 +1,81 @@
+{
+  "account": "quant",
+  "strategy": "quant",
+  "strategy_version": "strategy-v1.7",
+  "trade_date": "2026-12-18",
+  "decided_on": "2026-12-17",
+  "frozen_at": "2026-12-17T20:01:12",
+  "regime": "defense",
+  "risk_state": "warn",
+  "band": {
+    "min": 0.3,
+    "max": 0.5,
+    "stock_max": 0.5
+  },
+  "equity_estimate": 82989.86,
+  "meta": {},
+  "draft_errors": [],
+  "orders": [
+    {
+      "code": "sz002642",
+      "name": "荣联科技",
+      "target_weight": 0.0,
+      "reason_type": "stop_loss",
+      "reason": "系统强制卖出：stop_loss",
+      "status": "approved",
+      "risk_notes": [
+        "强制卖出"
+      ],
+      "id": "20261218-quant-01"
+    },
+    {
+      "target_weight": 0.125,
+      "reason_type": "entry",
+      "risk_notes": [
+        "按单票上限/单笔风险 1% 下调至 12.5%",
+        "本周新开仓已达上限 3"
+      ],
+      "code": "sz002086",
+      "name": "东方海洋",
+      "reason": "初筛排名 1，20 日风险调整动量 0.86",
+      "status": "rejected",
+      "id": "20261218-quant-02"
+    },
+    {
+      "target_weight": 0.125,
+      "reason_type": "entry",
+      "risk_notes": [
+        "本周新开仓已达上限 3"
+      ],
+      "code": "sh603232",
+      "name": "格尔软件",
+      "reason": "初筛排名 2，20 日风险调整动量 0.76",
+      "status": "rejected",
+      "id": "20261218-quant-03"
+    },
+    {
+      "target_weight": 0.125,
+      "reason_type": "entry",
+      "risk_notes": [
+        "本周新开仓已达上限 3"
+      ],
+      "code": "sz301316",
+      "name": "慧博云通",
+      "reason": "初筛排名 3，20 日风险调整动量 0.75",
+      "status": "rejected",
+      "id": "20261218-quant-04"
+    },
+    {
+      "target_weight": 0.125,
+      "reason_type": "entry",
+      "risk_notes": [
+        "本周新开仓已达上限 3"
+      ],
+      "code": "sz000721",
+      "name": "西安饮食",
+      "reason": "初筛排名 4，20 日风险调整动量 0.69",
+      "status": "rejected",
+      "id": "20261218-quant-05"
+    }
+  ]
+}
