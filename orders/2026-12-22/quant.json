@@ -1,0 +1,69 @@
+{
+  "account": "quant",
+  "strategy": "quant",
+  "strategy_version": "strategy-v1.7",
+  "trade_date": "2026-12-22",
+  "decided_on": "2026-12-21",
+  "frozen_at": "2026-12-21T20:14:18",
+  "regime": "defense",
+  "risk_state": "warn",
+  "band": {
+    "min": 0.3,
+    "max": 0.5,
+    "stock_max": 0.5
+  },
+  "equity_estimate": 83818.9,
+  "meta": {},
+  "draft_errors": [],
+  "orders": [
+    {
+      "target_weight": 0.0,
+      "reason_type": "exit",
+      "risk_notes": [
+        "未满最短持有期 3 个交易日"
+      ],
+      "code": "sz002268",
+      "name": "电科网安",
+      "reason": "跌出初筛排名前 12 或不再符合条件",
+      "status": "rejected",
+      "id": "20261222-quant-01"
+    },
+    {
+      "target_weight": 0.125,
+      "reason_type": "entry",
+      "risk_notes": [
+        "本周新开仓已达上限 3"
+      ],
+      "code": "sz000721",
+      "name": "西安饮食",
+      "reason": "初筛排名 1，20 日风险调整动量 1.02",
+      "status": "rejected",
+      "id": "20261222-quant-02"
+    },
+    {
+      "target_weight": 0.125,
+      "reason_type": "entry",
+      "risk_notes": [
+        "按单票上限/单笔风险 1% 下调至 12.5%",
+        "本周新开仓已达上限 3"
+      ],
+      "code": "sz002017",
+      "name": "东信和平",
+      "reason": "初筛排名 2，20 日风险调整动量 0.84",
+      "status": "rejected",
+      "id": "20261222-quant-03"
+    },
+    {
+      "code": "sh510300",
+      "name": "沪深300ETF",
+      "target_weight": 0.239,
+      "reason_type": "park",
+      "reason": "底仓 ETF：闲置资金停泊",
+      "status": "approved",
+      "risk_notes": [
+        "市场状态 defense，风控状态 warn，总仓位区间 30%-50%"
+      ],
+      "id": "20261222-quant-04"
+    }
+  ]
+}

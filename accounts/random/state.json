@@ -14,7 +14,7 @@
       "first_buy_date": "2026-11-24",
       "hfq": 2.8074025480892,
       "last_buy_date": "2026-11-24",
-      "last_price": 50.99,
+      "last_price": 50.15,
       "stop_price": 46.871,
       "high_close": 53.0
     },
@@ -27,7 +27,7 @@
       "first_buy_date": "2026-11-24",
       "hfq": 154.0324234714716,
       "last_buy_date": "2026-11-24",
-      "last_price": 11.7,
+      "last_price": 11.77,
       "stop_price": 11.323,
       "high_close": 12.45
     },
@@ -40,7 +40,7 @@
       "first_buy_date": "2026-11-24",
       "hfq": 2.319458342765,
       "last_buy_date": "2026-11-24",
-      "last_price": 7.38,
+      "last_price": 7.29,
       "stop_price": 7.288,
       "high_close": 8.02
     },
@@ -53,9 +53,9 @@
       "first_buy_date": "2026-12-16",
       "hfq": 25.6724884467241,
       "last_buy_date": "2026-12-16",
-      "last_price": 17.78,
+      "last_price": 18.57,
       "stop_price": 16.05,
-      "high_close": 17.78
+      "high_close": 18.57
     },
     "sh510300": {
       "name": "沪深300ETF",
@@ -66,8 +66,8 @@
       "first_buy_date": "2026-12-16",
       "hfq": 1.0,
       "last_buy_date": "2026-12-16",
-      "last_price": 4.069,
-      "high_close": 4.071
+      "last_price": 4.078,
+      "high_close": 4.078
     }
   },
   "peak": 100558.60999999999,
@@ -75,7 +75,7 @@
   "breaker_until": null,
   "dd_warn": false,
   "pending_exits": {},
-  "last_settled": "2026-12-18",
+  "last_settled": "2026-12-21",
   "executed": [
     "2026-10-26",
     "2026-10-27",
