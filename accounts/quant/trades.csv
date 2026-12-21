@@ -66,3 +66,7 @@ date,account,order_id,code,name,side,shares,price,amount,commission,stamp_tax,tr
 2026-12-16,quant,20261216-quant-08,sh510300,沪深300ETF,buy,7600.0,4.078,30992.8,7.75,0.0,0.0,15.2,,False,,park,minute,
 2026-12-17,quant,20261217-quant-01,sz000158,常山北明,sell,400.0,18.482,7392.8,5,3.7,0.07,7.2,-2495.07,,True,stop_loss,minute,
 2026-12-18,quant,20261218-quant-01,sz002642,荣联科技,sell,800.0,11.079,8863.2,5,4.43,0.09,8.8,-2098.63,,True,stop_loss,minute,
+2026-12-21,quant,20261221-quant-05,sh510300,沪深300ETF,sell,7800.0,4.063,31691.4,7.92,0.0,0.0,15.6,-212.71,,False,park,minute,
+2026-12-21,quant,20261221-quant-01,sz002268,电科网安,buy,300.0,29.359,8807.7,5,0.0,0.09,8.7,,True,,entry,minute,
+2026-12-21,quant,20261221-quant-02,sz301316,慧博云通,buy,100.0,56.226,5622.6,5,0.0,0.06,5.6,,True,,entry,minute,
+2026-12-21,quant,20261221-quant-03,sh603009,北特科技,buy,100.0,73.373,7337.3,5,0.0,0.07,7.3,,True,,entry,minute,
