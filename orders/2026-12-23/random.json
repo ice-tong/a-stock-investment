@@ -1,0 +1,98 @@
+{
+  "account": "random",
+  "strategy": "random",
+  "strategy_version": "strategy-v1.7",
+  "trade_date": "2026-12-23",
+  "decided_on": "2026-12-22",
+  "frozen_at": "2026-12-22T20:11:51",
+  "regime": "defense",
+  "risk_state": "normal",
+  "band": {
+    "min": 0.3,
+    "max": 0.5,
+    "stock_max": 0.5
+  },
+  "equity_estimate": 98439.87,
+  "meta": {},
+  "draft_errors": [],
+  "orders": [
+    {
+      "code": "sz000001",
+      "name": "平安银行",
+      "target_weight": 0.0,
+      "reason_type": "time_stop",
+      "reason": "系统强制卖出：time_stop",
+      "status": "approved",
+      "risk_notes": [
+        "强制卖出"
+      ],
+      "id": "20261223-random-01"
+    },
+    {
+      "code": "sh601288",
+      "name": "农业银行",
+      "target_weight": 0.0,
+      "reason_type": "time_stop",
+      "reason": "系统强制卖出：time_stop",
+      "status": "approved",
+      "risk_notes": [
+        "强制卖出"
+      ],
+      "id": "20261223-random-02"
+    },
+    {
+      "target_weight": 0.0,
+      "reason_type": "exit",
+      "risk_notes": [],
+      "code": "sh601088",
+      "name": "中国神华",
+      "reason": "持有满 20 个交易日轮换",
+      "status": "approved",
+      "id": "20261223-random-03"
+    },
+    {
+      "target_weight": 0.125,
+      "reason_type": "entry",
+      "risk_notes": [
+        "按单票上限/单笔风险 1% 下调至 12.5%"
+      ],
+      "code": "sz301316",
+      "name": "慧博云通",
+      "reason": "随机抽取（初筛排名 6）",
+      "status": "adjusted",
+      "id": "20261223-random-04"
+    },
+    {
+      "target_weight": 0.125,
+      "reason_type": "entry",
+      "risk_notes": [],
+      "code": "sz002050",
+      "name": "三花智控",
+      "reason": "随机抽取（初筛排名 30）",
+      "status": "approved",
+      "id": "20261223-random-05"
+    },
+    {
+      "target_weight": 0.125,
+      "reason_type": "entry",
+      "risk_notes": [],
+      "code": "sz002439",
+      "name": "启明星辰",
+      "reason": "随机抽取（初筛排名 14）",
+      "status": "approved",
+      "id": "20261223-random-06"
+    },
+    {
+      "code": "sh510300",
+      "name": "沪深300ETF",
+      "target_weight": 0.0069,
+      "reason_type": "park",
+      "reason": "底仓 ETF：闲置资金停泊",
+      "status": "approved",
+      "risk_notes": [
+        "市场状态 defense，风控状态 normal，总仓位区间 30%-50%"
+      ],
+      "id": "20261223-random-07"
+    }
+  ]
+}
