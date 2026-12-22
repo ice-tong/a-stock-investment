@@ -70,3 +70,4 @@ date,account,order_id,code,name,side,shares,price,amount,commission,stamp_tax,tr
 2026-12-21,quant,20261221-quant-01,sz002268,电科网安,buy,300.0,29.359,8807.7,5,0.0,0.09,8.7,,True,,entry,minute,
 2026-12-21,quant,20261221-quant-02,sz301316,慧博云通,buy,100.0,56.226,5622.6,5,0.0,0.06,5.6,,True,,entry,minute,
 2026-12-21,quant,20261221-quant-03,sh603009,北特科技,buy,100.0,73.373,7337.3,5,0.0,0.07,7.3,,True,,entry,minute,
+2026-12-22,quant,20261222-quant-04,sh510300,沪深300ETF,buy,2300.0,4.038,9287.4,5,0.0,0.0,4.6,,False,,park,minute,
