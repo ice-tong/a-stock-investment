@@ -14,7 +14,7 @@
       "first_buy_date": "2026-12-16",
       "hfq": 25.6724884467241,
       "last_buy_date": "2026-12-16",
-      "last_price": 19.37,
+      "last_price": 18.81,
       "stop_price": 16.05,
       "high_close": 19.37
     },
@@ -27,7 +27,7 @@
       "first_buy_date": "2026-12-16",
       "hfq": 1.0,
       "last_buy_date": "2026-12-16",
-      "last_price": 4.065,
+      "last_price": 4.032,
       "high_close": 4.078
     },
     "sz301316": {
@@ -39,8 +39,9 @@
       "first_buy_date": "2026-12-23",
       "hfq": 1.0123749514785,
       "last_buy_date": "2026-12-23",
-      "last_price": 48.72,
-      "stop_price": 44.891
+      "last_price": 48.64,
+      "stop_price": 44.891,
+      "high_close": 48.64
     },
     "sz002050": {
       "name": "三花智控",
@@ -51,8 +52,9 @@
       "first_buy_date": "2026-12-23",
       "hfq": 15.6193008142544,
       "last_buy_date": "2026-12-23",
-      "last_price": 34.44,
-      "stop_price": 31.732
+      "last_price": 34.32,
+      "stop_price": 31.732,
+      "high_close": 34.32
     },
     "sz002439": {
       "name": "启明星辰",
@@ -63,19 +65,17 @@
       "first_buy_date": "2026-12-23",
       "hfq": 8.426826657426899,
       "last_buy_date": "2026-12-23",
-      "last_price": 15.11,
-      "stop_price": 13.935
+      "last_price": 15.08,
+      "stop_price": 13.935,
+      "high_close": 15.08
     }
   },
   "peak": 100558.60999999999,
   "halted": false,
   "breaker_until": null,
   "dd_warn": false,
-  "pending_exits": {
-    "sz000001": "time_stop",
-    "sh601288": "time_stop"
-  },
-  "last_settled": "2026-12-22",
+  "pending_exits": {},
+  "last_settled": "2026-12-23",
   "executed": [
     "2026-10-26",
     "2026-10-27",
