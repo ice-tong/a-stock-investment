@@ -2,48 +2,9 @@
   "name": "random",
   "strategy": "random",
   "initial_cash": 100000,
-  "cash": 50272.369999999966,
+  "cash": 54605.23999999997,
   "start_date": "2026-10-23",
   "positions": {
-    "sh601088": {
-      "name": "中国神华",
-      "kind": "stock",
-      "role": "stock",
-      "shares": 200.0,
-      "cost": 10189.300000000001,
-      "first_buy_date": "2026-11-24",
-      "hfq": 2.8074025480892,
-      "last_buy_date": "2026-11-24",
-      "last_price": 51.08,
-      "stop_price": 46.871,
-      "high_close": 53.0
-    },
-    "sz000001": {
-      "name": "平安银行",
-      "kind": "stock",
-      "role": "stock",
-      "shares": 900.0,
-      "cost": 11076.91,
-      "first_buy_date": "2026-11-24",
-      "hfq": 154.0324234714716,
-      "last_buy_date": "2026-11-24",
-      "last_price": 11.92,
-      "stop_price": 11.323,
-      "high_close": 12.45
-    },
-    "sh601288": {
-      "name": "农业银行",
-      "kind": "stock",
-      "role": "stock",
-      "shares": 1500.0,
-      "cost": 11882.12,
-      "first_buy_date": "2026-11-24",
-      "hfq": 2.319458342765,
-      "last_buy_date": "2026-11-24",
-      "last_price": 7.42,
-      "stop_price": 7.288,
-      "high_close": 8.02
-    },
     "sz300017": {
       "name": "网宿科技",
       "kind": "stock",
@@ -61,13 +22,49 @@
       "name": "沪深300ETF",
       "kind": "etf",
       "role": "park",
-      "shares": 1100.0,
-      "cost": 4490.8,
+      "shares": 100.0,
+      "cost": 408.2545454545457,
       "first_buy_date": "2026-12-16",
       "hfq": 1.0,
       "last_buy_date": "2026-12-16",
       "last_price": 4.065,
       "high_close": 4.078
+    },
+    "sz301316": {
+      "name": "慧博云通",
+      "kind": "stock",
+      "role": "stock",
+      "shares": 200.0,
+      "cost": 9758.9,
+      "first_buy_date": "2026-12-23",
+      "hfq": 1.0123749514785,
+      "last_buy_date": "2026-12-23",
+      "last_price": 48.72,
+      "stop_price": 44.891
+    },
+    "sz002050": {
+      "name": "三花智控",
+      "kind": "stock",
+      "role": "stock",
+      "shares": 300.0,
+      "cost": 10347.3,
+      "first_buy_date": "2026-12-23",
+      "hfq": 15.6193008142544,
+      "last_buy_date": "2026-12-23",
+      "last_price": 34.44,
+      "stop_price": 31.732
+    },
+    "sz002439": {
+      "name": "启明星辰",
+      "kind": "stock",
+      "role": "stock",
+      "shares": 800.0,
+      "cost": 12117.12,
+      "first_buy_date": "2026-12-23",
+      "hfq": 8.426826657426899,
+      "last_buy_date": "2026-12-23",
+      "last_price": 15.11,
+      "stop_price": 13.935
     }
   },
   "peak": 100558.60999999999,
@@ -119,6 +116,7 @@
     "2026-12-17",
     "2026-12-18",
     "2026-12-21",
-    "2026-12-22"
+    "2026-12-22",
+    "2026-12-23"
   ]
 }
