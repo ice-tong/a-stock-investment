@@ -25,3 +25,4 @@ date,account,order_id,code,name,side,shares,price,amount,commission,stamp_tax,tr
 2026-12-23,random,20261223-random-04,sz301316,慧博云通,buy,200.0,48.769,9753.8,5,0.0,0.1,9.8,,True,,entry,minute,
 2026-12-23,random,20261223-random-05,sz002050,三花智控,buy,300.0,34.474,10342.2,5,0.0,0.1,10.2,,True,,entry,minute,
 2026-12-23,random,20261223-random-06,sz002439,启明星辰,buy,800.0,15.14,12112.0,5,0.0,0.12,24.0,,True,,entry,minute,
+2026-12-24,random,20261224-random-01,sh510300,沪深300ETF,buy,1300.0,4.007,5209.1,5,0.0,0.0,2.6,,False,,park,minute,

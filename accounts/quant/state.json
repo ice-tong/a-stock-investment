@@ -2,59 +2,20 @@
   "name": "quant",
   "strategy": "quant",
   "initial_cash": 100000,
-  "cash": 42456.49999999992,
+  "cash": 41588.87999999992,
   "start_date": "2026-10-23",
   "positions": {
     "sh510300": {
       "name": "沪深300ETF",
       "kind": "etf",
       "role": "park",
-      "shares": 4800.0,
-      "cost": 19515.53743932039,
+      "shares": 10200.0,
+      "cost": 41158.74743932039,
       "first_buy_date": "2026-11-27",
       "hfq": 1.0,
-      "last_buy_date": "2026-12-22",
-      "last_price": 4.032,
+      "last_buy_date": "2026-12-24",
+      "last_price": 4.005,
       "high_close": 4.183
-    },
-    "sz002268": {
-      "name": "电科网安",
-      "kind": "stock",
-      "role": "stock",
-      "shares": 300.0,
-      "cost": 8812.79,
-      "first_buy_date": "2026-12-21",
-      "hfq": 8.6262399673441,
-      "last_buy_date": "2026-12-21",
-      "last_price": 26.92,
-      "stop_price": 27.026,
-      "high_close": 29.65
-    },
-    "sz301316": {
-      "name": "慧博云通",
-      "kind": "stock",
-      "role": "stock",
-      "shares": 100.0,
-      "cost": 5627.660000000001,
-      "first_buy_date": "2026-12-21",
-      "hfq": 1.0123749514785,
-      "last_buy_date": "2026-12-21",
-      "last_price": 48.64,
-      "stop_price": 51.774,
-      "high_close": 56.17
-    },
-    "sh603009": {
-      "name": "北特科技",
-      "kind": "stock",
-      "role": "stock",
-      "shares": 100.0,
-      "cost": 7342.37,
-      "first_buy_date": "2026-12-21",
-      "hfq": 2.6348563634441,
-      "last_buy_date": "2026-12-21",
-      "last_price": 72.01,
-      "stop_price": 67.55,
-      "high_close": 73.4
     }
   },
   "peak": 100230.33999999997,
@@ -107,6 +68,7 @@
     "2026-12-18",
     "2026-12-21",
     "2026-12-22",
-    "2026-12-23"
+    "2026-12-23",
+    "2026-12-24"
   ]
 }
