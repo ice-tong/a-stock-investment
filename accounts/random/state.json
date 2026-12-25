@@ -14,7 +14,7 @@
       "first_buy_date": "2026-12-16",
       "hfq": 25.6724884467241,
       "last_buy_date": "2026-12-16",
-      "last_price": 19.11,
+      "last_price": 19.21,
       "stop_price": 16.05,
       "high_close": 19.37
     },
@@ -27,7 +27,7 @@
       "first_buy_date": "2026-12-16",
       "hfq": 1.0,
       "last_buy_date": "2026-12-24",
-      "last_price": 4.003,
+      "last_price": 4.006,
       "high_close": 4.078
     },
     "sz301316": {
@@ -39,7 +39,7 @@
       "first_buy_date": "2026-12-23",
       "hfq": 1.0123749514785,
       "last_buy_date": "2026-12-23",
-      "last_price": 48.01,
+      "last_price": 47.37,
       "stop_price": 44.891,
       "high_close": 48.64
     },
@@ -52,7 +52,7 @@
       "first_buy_date": "2026-12-23",
       "hfq": 15.6193008142544,
       "last_buy_date": "2026-12-23",
-      "last_price": 36.04,
+      "last_price": 35.37,
       "stop_price": 31.732,
       "high_close": 36.04
     },
@@ -65,9 +65,9 @@
       "first_buy_date": "2026-12-23",
       "hfq": 8.426826657426899,
       "last_buy_date": "2026-12-23",
-      "last_price": 15.83,
+      "last_price": 17.41,
       "stop_price": 13.935,
-      "high_close": 15.83
+      "high_close": 17.41
     }
   },
   "peak": 100558.60999999999,
@@ -75,7 +75,7 @@
   "breaker_until": null,
   "dd_warn": false,
   "pending_exits": {},
-  "last_settled": "2026-12-24",
+  "last_settled": "2026-12-25",
   "executed": [
     "2026-10-26",
     "2026-10-27",
